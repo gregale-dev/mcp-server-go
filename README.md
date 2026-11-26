@@ -1,5 +1,7 @@
 # Remote MCP server in Go that scales to zero
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/mcp-server-go)
+
 A stateless Streamable HTTP [MCP](https://modelcontextprotocol.io) server in
 Go using the official `modelcontextprotocol/go-sdk`, ready to deploy as a
 remote HTTPS endpoint on [Gregale](https://gregale.dev). Enforces bounded JSON
